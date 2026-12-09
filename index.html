@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AccessLoop — verified mobility and home-access aids to rent, buy, and re-home." />
+  <meta name="theme-color" content="#17243d" />
+  <title>AccessLoop — Independence, within reach</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#shop">Skip to shop</a>
+  <div class="notice"><span>EVERY AID IS SAFETY-CHECKED</span><i></i><span>FREE DELIVERY + SETUP ABOVE ₹999</span><i></i><span>RETURN IT WHEN YOU’RE READY</span></div>
+  <header class="header">
+    <a class="logo" href="#home" aria-label="AccessLoop home"><b>a</b><span>access<em>loop</em></span></a>
+    <nav aria-label="Primary"><a href="#shop">Shop aids</a><a href="#how">How it works</a><a href="#impact">Our loop</a></nav>
+    <div class="tools"><button class="fit-link" id="quizOpen" type="button">Find my fit ↗</button><button class="basket-btn" id="basketOpen" type="button" aria-label="Open basket"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg><span>Basket</span><b id="basketCount">0</b></button></div>
+  </header>
+
+  <main id="home">
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-copy"><p class="eyebrow"><i></i> MOBILITY, ON YOUR TERMS</p><h1 id="heroTitle">Independence<br />should be <em>within reach.</em></h1><p class="lead">Thoughtfully restored mobility and home-access aids—available to rent, buy, or pass on when their job is done.</p><div class="hero-cta"><a href="#shop" class="primary">Explore the shop <span>→</span></a><button class="star-link" id="heroQuiz" type="button"><b>✦</b> Find the right aid</button></div><div class="trust"><span><strong>3-point</strong>safety check</span><span><strong>48 hr</strong>delivery in-city</span><span><strong>1:1</strong>setup support</span></div></div>
+      <div class="scene" aria-label="Stylised foldable walker and threshold ramp"><div class="sun"></div><div class="circle"></div><p class="scene-copy top">GOOD DESIGN<br />SHOULD MOVE<br />WITH YOU</p><div class="ramp"><i></i><i></i><i></i></div><div class="walker"><b></b><i class="h a"></i><i class="h b"></i><i class="leg a"></i><i class="leg b"></i><i class="leg c"></i><i class="leg d"></i><em class="wheel a"></em><em class="wheel b"></em></div><div class="stool"><i></i><b></b></div><div class="plant"><i></i><i></i><i></i><b></b></div><p class="scene-copy bottom">RETURNED ≠<br />LESS USEFUL</p></div>
+      <a class="scroll" href="#how">SCROLL TO LEARN ↓</a>
+    </section>
+
+    <section class="gap"><div><p class="eyebrow">THE GAP WE CLOSE</p><h2>Useful aids shouldn’t<br />be <em>hard to find.</em></h2></div><div class="gap-stats"><article><b>₹18,000+</b><p>can be the cost of a basic walker and home modifications.</p></article><article><b>Short-term</b><p>injury recovery often needs gear for weeks, not forever.</p></article><article><b>Still useful</b><p>equipment is too often stored away instead of re-homed.</p></article></div></section>
+
+    <section class="how" id="how"><div class="kicker"><b>01</b><span>ONE AID, MANY CHAPTERS</span></div><div class="how-intro"><h2>It moves through<br />life with <em>you.</em></h2><p>AccessLoop makes quality assistive aids easier to access and easier to pass forward—without compromising on safety, dignity, or good design.</p></div><div class="steps"><article><div class="step-icon choose">✓</div><span>01 / CHOOSE</span><h3>Start with your day</h3><p>Browse by the activity you want support with, not by a diagnosis.</p></article><article><div class="step-icon delivery">→</div><span>02 / USE</span><h3>We deliver + orient</h3><p>Your aid arrives cleaned, safety-checked and ready for a real home.</p></article><article><div class="step-icon return">↺</div><span>03 / RE-HOME</span><h3>Pass it onward</h3><p>Schedule a pickup anytime. We service it and begin its next chapter.</p></article></div></section>
+
+    <section class="shop" id="shop" aria-labelledby="shopTitle"><div class="shop-head"><div><div class="kicker light"><b>02</b><span>THE ACCESS SHOP</span></div><h2 id="shopTitle">Small changes.<br /><em>More freedom.</em></h2></div><p>Every item includes its condition, care history and what it is designed to help with.</p></div><div class="shop-controls"><div class="filters" aria-label="Product filters"><button class="filter active" data-filter="all">All aids</button><button class="filter" data-filter="move">Move around</button><button class="filter" data-filter="home">At home</button><button class="filter" data-filter="sensory">Focus + sensory</button></div><button class="search-btn" id="searchOpen"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/></svg> Search</button></div><p class="status" id="shopStatus" aria-live="polite"></p><div class="product-grid" id="productGrid"></div></section>
+
+    <section class="fit-banner"><div class="question-art"><i></i><i></i><b>?</b><span></span><span></span></div><div><p class="eyebrow">NOT SURE WHERE TO BEGIN?</p><h2>Start with your<br /><em>everyday.</em></h2><p>Three quick questions about your space and routine can point you to an aid that makes sense.</p></div><button class="dark-btn" id="fitOpen" type="button">Find my fit <span>→</span></button></section>
+
+    <section class="impact" id="impact"><div class="impact-copy"><div class="kicker"><b>03</b><span>THE ACCESS LOOP</span></div><h2>Access is better<br />when it’s <em>shared.</em></h2><p>Not everyone needs an aid forever. By renting, repairing and re-homing equipment, we reduce cost barriers and keep useful tools in motion.</p><a href="#shop" class="inline">See aids ready today →</a></div><div class="impact-art"><div class="stamp">CARE HISTORY<br />VERIFIED</div><div class="metric one"><b id="reuseStat">0</b><span>aids re-homed</span></div><div class="metric two"><b id="savingStat">0</b><span>saved by families</span></div><div class="path"><i></i><i></i><i></i><i></i><i></i></div><div class="chapter">THIS AID<br />HAS 2 MORE<br />CHAPTERS<br />AHEAD <b>↗</b></div></div></section>
+
+    <section class="disclaimer"><b>✦</b><div><p class="eyebrow">A NOTE ON CARE</p><h2>Helpful tools, not medical advice.</h2></div><p>Every AccessLoop product includes usage information and condition notes. Please speak with a qualified professional for personal health, mobility or safety advice.</p></section>
+  </main>
+
+  <footer><a class="logo" href="#home"><b>a</b><span>access<em>loop</em></span></a><p>Independence, within reach.</p><div><a href="#shop">Shop aids</a><a href="#how">How it works</a><a href="#impact">Our loop</a></div><small>© <span id="year"></span> AccessLoop · Built for a more accessible everyday.</small></footer>
+
+  <aside class="basket" id="basket" aria-labelledby="basketTitle" aria-hidden="true"><div class="basket-head"><div><p class="eyebrow">YOUR ACCESS KIT</p><h2 id="basketTitle">Basket <span id="basketTitleCount">(0)</span></h2></div><button class="close" id="basketClose" aria-label="Close basket">×</button></div><div class="meter"><div><span id="deliveryText">Add ₹999 for free setup delivery</span><span>₹999</span></div><i><b id="deliveryBar"></b></i></div><div class="basket-items" id="basketItems"></div><div class="basket-bottom"><div><span>Subtotal</span><strong id="basketTotal">₹0</strong></div><p>Secure checkout · Care history included.</p><button class="checkout" id="checkout">Continue safely <span>→</span></button></div></aside><div class="backdrop" id="backdrop"></div>
+  <dialog class="product-dialog" id="productDialog"><button class="close dialog-close" aria-label="Close product">×</button><div id="dialogContent"></div></dialog>
+  <div class="search-overlay" id="searchOverlay" aria-hidden="true"><div class="search-box"><button class="close search-close" aria-label="Close search">×</button><p class="eyebrow">SEARCH THE ACCESS SHOP</p><label class="sr-only" for="searchInput">Search aids</label><input id="searchInput" type="search" autocomplete="off" placeholder="Try “ramp”, “shower”, or “quiet”"/><div id="searchResults"></div></div></div>
+  <dialog class="quiz" id="quizDialog"><button class="close quiz-close" aria-label="Close guide">×</button><div id="quizContent"></div></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
